@@ -118,10 +118,11 @@
           <a href="slides/lecture_2.pdf"><span class="lang-en">Lecture 2 notes (PDF)</span><span class="lang-zh">讲义 2（PDF）</span></a><br>
           <a href="demos/backprop-lab/"><span class="lang-en">Demo 1 &middot; Backprop Lab</span><span class="lang-zh">Demo 1 &middot; 反向传播实验室</span></a><br>
           <a href="demos/first-trial-demo/"><span class="lang-en">Demo 2 &middot; First Trial</span><span class="lang-zh">Demo 2 &middot; 先把训练跑起来</span></a><br>
-          <a href="demos/nn-signal-lab/"><span class="lang-en">Demo 3 &middot; Signal Propagation Lab</span><span class="lang-zh">Demo 3 &middot; 信号传播实验室</span></a>
+          <a href="demos/gd1d-lab/"><span class="lang-en">Demo 3 &middot; 1-D Gradient Descent</span><span class="lang-zh">Demo 3 &middot; 一维梯度下降</span></a><br>
+          <a href="demos/nn-signal-lab/"><span class="lang-en">Demo 4 &middot; Signal Propagation Lab</span><span class="lang-zh">Demo 4 &middot; 信号传播实验室</span></a>
         </td>
-        <td><span class="lang-en">Step backprop one phase at a time, then choose the initialization of every layer and train — then measure the activation and gradient statistics across depth</span>
-            <span class="lang-zh">逐阶段走一遍反向传播；再逐层选择初始化并训练——然后测量不同深度的激活与梯度统计量</span></td>
+        <td><span class="lang-en">Step backprop one phase at a time; clear all six scenarios of the exploration lab; choose the start and the step size in the 1-D lab; then read the activation and gradient statistics across depth</span>
+            <span class="lang-zh">逐阶段走一遍反向传播；通关探索实验的六个场景；在一维实验里自己选起点与步长；再看不同深度的激活与梯度统计量</span></td>
       </tr>
 
       <tr>
@@ -131,7 +132,8 @@
             <span class="lang-zh"><strong>深度与归一化。</strong>深度为何难训；LayerNorm 与 RMSNorm。</span></td>
         <td>
           <a href="slides/lecture_3.pdf"><span class="lang-en">Lecture 3 notes (PDF)</span><span class="lang-zh">讲义 3（PDF）</span></a><br>
-          <a href="demos/deep-train-lab/"><span class="lang-en">Demo 1 &middot; Deep Train Lab</span><span class="lang-zh">Demo 1 &middot; 深度训练实验室</span></a>
+          <a href="demos/deep-train-lab/"><span class="lang-en">Demo 1 &middot; Deep Train Lab</span><span class="lang-zh">Demo 1 &middot; 深度训练实验室</span></a><br>
+          <a href="demos/nn-signal-lab/"><span class="lang-en">Demo 2 &middot; Signal Propagation Lab</span><span class="lang-zh">Demo 2 &middot; 信号传播实验室</span></a>
         </td>
         <td><span class="lang-en">Push the depth far past the range that was tuned, and watch the training loss</span>
             <span class="lang-zh">把深度推到此前调参范围之外，看训练 loss 的变化</span></td>
@@ -145,7 +147,8 @@
         <td>
           <a href="slides/lecture_4.pdf"><span class="lang-en">Lecture 4 notes (PDF)</span><span class="lang-zh">讲义 4（PDF）</span></a>
         </td>
-        <td></td>
+        <td><span class="lang-en">In-class practice questions: count LayerNorm&rsquo;s parameters; decide which axis each normalization reduces over</span>
+            <span class="lang-zh">课堂练习：数清 LayerNorm 的参数量；判断每种归一化沿哪个轴做归约</span></td>
       </tr>
 
       <tr><td colspan="5" class="sub holiday"><span class="lang-en">Oct 6 &mdash; National Day holiday, no class</span><span class="lang-zh">10 月 6 日 &mdash; 国庆假期，停课</span></td></tr>
@@ -160,8 +163,8 @@
           <a href="demos/condscale-lab/"><span class="lang-en">Demo 1 &middot; Condition Number vs Standardization</span><span class="lang-zh">Demo 1 &middot; 条件数与标准化</span></a><br>
           <a href="demos/normalization-lab/"><span class="lang-en">Demo 2 &middot; Normalization Lab</span><span class="lang-zh">Demo 2 &middot; 归一化实验室</span></a>
         </td>
-        <td><span class="lang-en">Measure &kappa; before and after preprocessing; then compare BatchNorm and LayerNorm on a small network in the demo</span>
-            <span class="lang-zh">测量预处理前后的 &kappa;；再在 demo 里比较 BatchNorm 与 LayerNorm</span></td>
+        <td><span class="lang-en">Measure &kappa; before and after standardization; then compare no-norm, LayerNorm, BatchNorm and RMSNorm on the same small network</span>
+            <span class="lang-zh">测量标准化前后的 &kappa;；再在同一个网络里比较不做归一化、LayerNorm、BatchNorm 与 RMSNorm</span></td>
       </tr>
 
       <tr>
@@ -181,14 +184,14 @@
       <tr>
         <td class="week">7</td>
         <td class="when">Oct 27</td>
-        <td><span class="lang-en"><strong>Residual connections and the loss landscape.</strong> Mode connectivity; why depth trains again; an in-class compute race.</span>
-            <span class="lang-zh"><strong>残差连接与损失景观。</strong>模式连通性；深度为何重新可训；课堂算力比赛。</span></td>
+        <td><span class="lang-en"><strong>Residual connections and the loss landscape.</strong> Mode connectivity; why depth trains again; a two-minute estimate of the signal size after 40 blocks.</span>
+            <span class="lang-zh"><strong>残差连接与损失景观。</strong>模式连通性；深度为何重新可训；两分钟估算 40 个 block 之后的信号大小。</span></td>
         <td>
           <a href="slides/lecture_7.pdf"><span class="lang-en">Lecture 7 notes (PDF)</span><span class="lang-zh">讲义 7（PDF）</span></a><br>
           <a href="demos/loss-landscape-lab/"><span class="lang-en">Lab &middot; Loss Landscape</span><span class="lang-zh">实验 &middot; 损失景观</span></a>
         </td>
-        <td><span class="lang-en">MLP versus ResNet at fixed depth; slice the landscape; 20-minute race</span>
-            <span class="lang-zh">固定深度比较 MLP 与 ResNet；切一张景观切片；20 分钟比赛</span></td>
+        <td><span class="lang-en">Plain net versus ResNet at the same depth; write one number for the signal after 40 blocks; then three tasks in the landscape lab</span>
+            <span class="lang-zh">同深度下 plain net 与 ResNet 对比；为 40 个 block 之后的信号写一个数；再在景观实验里做三个任务</span></td>
       </tr>
 
       <tr class="examrow">
@@ -208,8 +211,8 @@
         <td>
           <a href="slides/lecture_8.pdf"><span class="lang-en">Lecture 8 notes (PDF)</span><span class="lang-zh">讲义 8（PDF）</span></a>
         </td>
-        <td><span class="lang-en">Read nanoGPT end to end; pre-train a small model</span>
-            <span class="lang-zh">通读 nanoGPT；预训练一个小模型</span></td>
+        <td><span class="lang-en">In-class exercises only: pick bag or bat for the blank; compare two sets of logits; choose the next BPE merge</span>
+            <span class="lang-zh">只有课堂练习：填空选 bag 还是 bat；比较两组 logits；判断 BPE 下一步合并哪一对</span></td>
       </tr>
 
       <tr>
@@ -220,8 +223,8 @@
         <td>
           <a href="slides/lecture_9.pdf"><span class="lang-en">Lecture 9 notes (PDF)</span><span class="lang-zh">讲义 9（PDF）</span></a>
         </td>
-        <td><span class="lang-en">Pre-train a small nanoGPT; budget its memory and FLOPs</span>
-            <span class="lang-zh">预训练一个小 nanoGPT；给它的显存与 FLOPs 记账</span></td>
+        <td><span class="lang-en">In-class exercises only: which candidate makes the smaller angle with q; one list, two queries</span>
+            <span class="lang-zh">只有课堂练习：哪个候选与 q 的夹角更小；一张列表、两个 query</span></td>
       </tr>
 
       <tr>
@@ -230,7 +233,9 @@
         <td><span class="lang-en"><strong>Language models III: training and inference.</strong> Shared parameters for variable-length inputs; vocabulary scores and the next-token loss; an attention lookup lab; padding and packing with causal masks; temperature, top-k, and sequential generation; learned, sinusoidal, and rotary position encodings.</span>
             <span class="lang-zh"><strong>语言模型 III：训练与推理。</strong>变长输入下的共享参数；词表打分与下一词损失；注意力检索实验；padding 与 packing 及因果掩码；温度、top-k 与逐词生成；可学习、正弦与旋转位置编码。</span></td>
         <td>
-          <a href="slides/lecture_10.pdf"><span class="lang-en">Lecture 10 notes (PDF)</span><span class="lang-zh">讲义 10（PDF）</span></a>
+          <a href="slides/lecture_10.pdf"><span class="lang-en">Lecture 10 notes (PDF)</span><span class="lang-zh">讲义 10（PDF）</span></a><br>
+          <a href="labs/attention-lookup/"><span class="lang-en">Lab 1 &middot; Attention Lookup</span><span class="lang-zh">实验 1 &middot; 注意力检索</span></a><br>
+          <a href="labs/variable-length-attention/"><span class="lang-en">Lab 2 &middot; Variable-Length Lookup</span><span class="lang-zh">实验 2 &middot; 变长检索</span></a>
         </td>
         <td><span class="lang-en">Train the lookup model; compare fixed- and variable-length prompts</span>
             <span class="lang-zh">训练检索模型；对比定长与变长输入</span></td>
@@ -252,8 +257,8 @@
       <tr>
         <td class="week">12</td>
         <td class="when">Dec 8</td>
-        <td><span class="lang-en"><strong>SFT and post-training.</strong> Instruction formatting and forgetting; low-rank updates and memory.</span>
-            <span class="lang-zh"><strong>SFT 与后训练。</strong>指令格式与遗忘；低秩更新与显存核算。</span></td>
+        <td><span class="lang-en"><strong>Transformer architecture.</strong> The components assembled into one stack: reading the original diagram, the decoder-only GPT block, where position and normalization go, counting the parameters; then a hyperparameter review.</span>
+            <span class="lang-zh"><strong>Transformer 架构。</strong>把组件组装成一整叠：读懂原始 Transformer 图、decoder-only 的 GPT block、位置编码与归一化放在哪、参数量核算；再走一遍超参数。</span></td>
         <td>&mdash;</td>
         <td></td>
       </tr>
